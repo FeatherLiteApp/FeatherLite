@@ -44,6 +44,9 @@ You can turn the check off in Settings. Updates are covered by this same license
 The Software includes components made by others, such as Python, Tcl/Tk and PyInstaller, which are
 provided under their own licenses. Nothing in this license limits your rights under those licenses.
 
+The Software can also, only when you ask it to, download Intel's PresentMon, a separate free program
+provided under the MIT license by its authors. PresentMon is not part of the Software.
+
 ## 6\. Games, brands and affiliation
 
 The Software is not made, sponsored or endorsed by any game developer or publisher, or by Steam, Valve,
